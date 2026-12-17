@@ -1,0 +1,11 @@
+# No van en el zip que descarga Runik (solo hacen falta para compilar)
+/fluidsynth export-ignore
+/src export-ignore
+/herramientas export-ignore
+/compilar.sh export-ignore
+/runik-fluidsynth-plugin.pro export-ignore
+/.gitignore export-ignore
+/.gitattributes export-ignore
+*.so binary
+*.sf2 binary
+*.mid binary

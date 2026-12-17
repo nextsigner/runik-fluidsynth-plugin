@@ -1,0 +1,6 @@
+{
+    "nombre": "runik-fluidsynth-plugin",
+    "version": "1.0.0",
+    "modulo": "runik.FluidSynth",
+    "descripcion": "Sintetizador FluidSynth: instrumentos SoundFont y archivos MIDI"
+}
